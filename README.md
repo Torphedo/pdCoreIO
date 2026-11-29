@@ -46,4 +46,5 @@ To that end, this project uses a GPL license.
 TLDR:
 > You can use this in your code, but make it GPL if you release it
 > (and also open-source your version of the library if you update it).
+      
 Read the license file for all the gory legalese details.
