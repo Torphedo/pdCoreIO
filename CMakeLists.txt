@@ -6,7 +6,7 @@ project(pdCoreIO
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON CACHE INTERNAL "")
 set(CMAKE_C_STANDARD 11)
 
-add_library(pd_common STATIC
+add_library(pd_core_io STATIC
     src/formats/pd_core_io.c
 )
 
