@@ -5,3 +5,4 @@
 #include "sth2.c"
 #include "wav.c"
 #include "alr.c"
+#include "genset.c"

@@ -49,32 +49,6 @@ typedef struct {
 // Flexible array member isn't counted in size
 static_assert(sizeof(cp00_t) == 0x8, "Wrong CP00 header size!");
 
-typedef enum {
-    SURFACE_BASIC_SILENT = 0,
-    SURFACE_BASIC_SILENT2,
-    SURFACE_METAL,
-    SURFACE_METAL_FOOT_DUST,
-    SURFACE_PLASTIC,
-    SURFACE_STONE = 7,
-    SURFACE_WOOD = 0x0A,
-    SURFACE_PEBBLES = 0x0B,
-    SURFACE_BROKEN_SOUND = 0x0C, // Unused, will break all sound effects after walking for a bit
-    SURFACE_WATER = 0x0D,
-    SURFACE_NO_STEP = 0x0E,
-    SURFACE_NO_STEP2 = 0x0F,
-    SURFACE_RESPAWN = 0x11, // Immediately respawns you when you land on it
-    SURFACE_CAMERA_PROJ_PASSTHROUGH = 0x12,
-    SURFACE_AIRBORNE_PASSRTHROUGH = 0x14,
-    SURFACE_HOLLOW_PIPE = 0x15,
-    SURFACE_STICKY = 0x16,
-    SURFACE_CLOTH = 0x17,
-    SURFACE_CERAMIC = 0x18,
-    SURFACE_GRASS = 0x1D,
-    SURFACE_DIRT = 0x1E,
-    SURFACE_AIRBORNE_PASSRTHROUGH2 = 0x1F,
-    SURFACE_DAMP_WOOD = 0x20,
-}pd_surface_type;
-
 typedef struct {
     u8 surface_type;
     s8 id;
@@ -85,7 +59,7 @@ typedef struct {
 
 typedef struct {
     u16 indices[3];
-    u16 unk; // Never read by game
+    u16 unk;
     vec3f normal;
 }oc00_idxbuf_entry;
 static_assert(sizeof(oc00_idxbuf_entry) == 0x14, "Wrong OC00 index buffer entry size!");
